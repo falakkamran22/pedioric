@@ -1,0 +1,171 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 35px 20px;
+    font-family: Arial, sans-serif;
+    background: #f7f9fc;
+    color: #1f2937;
+}
+
+h1 {
+    text-align: center;
+    margin: 0;
+    font-size: 36px;
+    color: #172554;
+}
+
+.subtitle {
+    text-align: center;
+    margin: 8px 0 35px;
+    color: #64748b;
+    font-size: 16px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 1250px;
+    border-collapse: separate;
+    border-spacing: 4px;
+    margin: auto;
+}
+
+td {
+    width: 5.55%;
+    height: 82px;
+    padding: 5px;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #64748b;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+td span {
+    display: block;
+    text-align: left;
+    font-size: 10px;
+    color: #475569;
+}
+
+td strong {
+    display: block;
+    font-size: 22px;
+    margin: 4px 0;
+    color: #111827;
+}
+
+td small {
+    display: block;
+    font-size: 9px;
+    color: #475569;
+}
+
+/* Empty cells */
+
+.empty {
+    border: none;
+    background: transparent;
+}
+
+/* Categories */
+
+.nonmetal {
+    background: #dbeafe;
+}
+
+.alkali {
+    background: #fee2e2;
+}
+
+.alkaline {
+    background: #ffedd5;
+}
+
+.transition {
+    background: #fef3c7;
+}
+
+.post {
+    background: #dcfce7;
+}
+
+.metalloid {
+    background: #e0e7ff;
+}
+
+.halogen {
+    background: #fce7f3;
+}
+
+.noble {
+    background: #cffafe;
+}
+
+.special {
+    background: #f3e8ff;
+}
+
+/* Lanthanides */
+
+.lanthanide {
+    background: #ede9fe;
+}
+
+/* Actinides */
+
+.actinide {
+    background: #fae8ff;
+}
+
+/* Hover */
+
+td:not(.empty):hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+}
+
+/* Series headings */
+
+.series-title {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #334155;
+    margin: 25px 0 5px;
+}
+
+.series {
+    min-width: 1250px;
+    width: 100%;
+}
+
+.series td {
+    width: 6.66%;
+}
+
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    table {
+        min-width: 1100px;
+    }
+}
